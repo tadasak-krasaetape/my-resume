@@ -1,0 +1,35 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fffaf7; /* ขาวอมพีชจางๆ */
+    color: #4a3e3d;
+    margin: 0;
+    padding: 20px 15px;
+}
+header {
+    background-color: #fcd5ce; /* ชมพูพีชพาสเทล */
+    color: #4a3e3d;
+    padding: 25px 30px;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 8px 20px rgba(252, 213, 206, 0.3);
+}
+.header-container { display: flex; align-items: center; justify-content: center; gap: 35px; flex-wrap: wrap; }
+.profile-img { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; }
+.profile-info { text-align: left; min-width: 280px; }
+header h1 { margin: 0; font-size: 2.2rem; color: #4a3e3d; }
+.title { font-size: 1.1rem; color: #d94e34; margin: 8px 0; font-weight: 600; }
+.contact { margin: 0; font-size: 0.95rem; color: #6d5957; }
+main {
+    background-color: #ffffff;
+    padding: 25px 40px;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(74, 62, 61, 0.02);
+}
+h2 { color: #4a3e3d; border-left: 4px solid #fcd5ce; padding-left: 12px; margin-top: 20px; font-size: 1.3rem; }
+p, ul li { line-height: 1.75; font-size: 1rem; color: #6d5957; }
+.project-item { background-color: #fff1ee; padding: 18px; border-radius: 12px; margin-bottom: 15px; }
+.project-item h3 { margin-top: 0; color: #4a3e3d; font-size: 1.1rem; }
+@media (max-width: 600px) { .profile-info { text-align: center; } }
